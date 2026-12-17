@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mahlet Nega - Software Engineering Student Portfolio"
+    />
+    <title>Mahlet Nega | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="#home" class="logo">Mahlet<span>.</span></a>
+
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="menu-btn" aria-label="Toggle navigation">
+          <i class="fas fa-bars"></i>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+          <p>Hello, I'm</p>
+          <h1>Mahlet <span>Nega</span></h1>
+          <h2>Software Engineering Student</h2>
+
+          <p class="description">
+            I'm a third-year Software Engineering student passionate about
+            technology and full-stack software development.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#about" class="btn">Discover More</a>
+            <a href="#contact" class="btn outline">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="mahlet.jpg.jpg" alt="Mahlet Nega" />
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <h2>About <span>Me</span></h2>
+
+        <div class="about-content">
+          <p>
+            My name is Mahlet Nega. I am a third-year Software Engineering
+            student at Bahir Dar University, Ethiopia.
+          </p>
+
+          <p>
+            I am passionate about technology, web development, and full-stack
+            software development. I enjoy learning programming languages and
+            exploring new technologies.
+          </p>
+
+          <p>
+            My goal is to become a skilled software engineer capable of building
+            innovative, reliable, and user-friendly applications.
+          </p>
+        </div>
+      </section>
+
+      <section id="education" class="section">
+        <h2>My <span>Education</span></h2>
+
+        <div class="education-card">
+          <i class="fas fa-graduation-cap"></i>
+          <h3>Bachelor of Science in Software Engineering</h3>
+          <h4>Bahir Dar University</h4>
+          <p>Currently a third-year undergraduate student.</p>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <h2>My <span>Skills</span></h2>
+
+        <p class="section-description">
+          Technologies and programming languages I am learning and working with.
+        </p>
+
+        <div class="cards-container">
+          <div class="card skill-card">
+            <i class="fab fa-html5"></i>
+            <h3>HTML5</h3>
+            <p>Building structured and semantic web pages.</p>
+          </div>
+
+          <div class="card skill-card">
+            <i class="fab fa-css3-alt"></i>
+            <h3>CSS3</h3>
+            <p>Creating beautiful and responsive designs.</p>
+          </div>
+          <div class="card skill-card">
+            <i class="fab fa-js"></i>
+            <h3>JavaScript</h3>
+            <p>Building interactive website features.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <h2>My <span>Projects</span></h2>
+
+        <p class="section-description">
+          I am currently learning and developing projects to improve my
+          programming and problem-solving skills.
+        </p>
+
+        <div class="cards-container">
+          <div class="card project-card">
+            <i class="fas fa-code"></i>
+            <h3>Personal Portfolio</h3>
+            <p>
+              A personal website introducing myself, my education, skills, and
+              interests.
+            </p>
+            <span>HTML | CSS | JavaScript</span>
+          </div>
+
+          <div class="card project-card">
+            <i class="fas fa-laptop-code"></i>
+            <h3>Upcoming Projects</h3>
+            <p>
+              Exploring new technologies and developing practical software
+              projects.
+            </p>
+            <span>Learning and Development</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>Contact <span>Me</span></h2>
+
+        <p class="section-description">
+          Have a question or want to connect? Feel free to reach out.
+        </p>
+
+        <form id="contact-form">
+          <input type="text" id="name" placeholder="Your Name" required />
+
+          <input type="email" id="email" placeholder="Your Email" required />
+
+          <textarea
+            id="message"
+            placeholder="Write your message..."
+            required
+          ></textarea>
+
+          <button type="submit" class="btn">
+            Send Message <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+
+        <p id="form-status" aria-live="polite"></p>
+
+        <div class="social-links">
+          <a href="https://github.com/Nylaa11" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/mahlet-nega "
+            aria-label="LinkedIn"
+          >
+            <i class="fab fa-linkedin"></i>
+          </a>
+
+          <a href="mailto:negamahelet@gmail.com" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; <span id="year"></span> Mahlet Nega. All Rights Reserved.</p>
+      <p>Designed and developed by Mahlet Nega.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
